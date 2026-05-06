@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATERIO - Dashboard</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<div class="d-flex">
+
+    <!-- ==================== SIDEBAR ==================== -->
+    <nav class="bg-white border-end shadow-sm" style="width: 260px; min-height: 100vh; position: fixed; overflow-y: auto;">
+        <div class="p-3">
+            <h4 class="text-primary fw-bold mb-4 px-3">MATERIO</h4>
+            
+            <div class="nav flex-column px-2">
+                <a href="#" class="nav-link active bg-primary bg-opacity-10 text-primary mb-1"><i class="bi bi-house-door me-3"></i> Dashboards</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-bar-chart me-3"></i> Analytics</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-cart me-3"></i> eCommerce</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-truck me-3"></i> Logistics</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-book me-3"></i> Academy</a>
+                
+                <hr>
+                
+                <small class="text-muted px-3">APPS & PAGES</small>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-envelope me-3"></i> Email</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-chat-dots me-3"></i> Chat</a>
+                <a href="#" class="nav-link mb-1"><i class="bi bi-calendar me-3"></i> Calendar</a>
+                <a href="#" class="nav-link mb-1 text-danger"><i class="bi bi-file-earmark-text me-3"></i> Invoice <span class="badge bg-danger">3</span></a>
+                
+                <!--more menu-->
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="flex-grow-1" style="margin-left: 260px;">
+        
+        <!-- Top Navbar -->
+        <nav class="navbar navbar-light bg-white border-bottom px-4 py-3 shadow-sm">
+            <div class="container-fluid">
+                <form class="d-flex w-50">
+                    <input class="form-control rounded-pill" type="search" placeholder="Search (Ctrl+K)" aria-label="Search">
+                </form>
+                
+                <div class="d-flex align-items-center gap-4">
+                    <i class="bi bi-bell fs-5"></i>
+                    <i class="bi bi-envelope fs-5"></i>
+                    <div class="d-flex align-items-center gap-2">
+                        <img width="50px" height="50px" src="https://tse2.mm.bing.net/th/id/OIP.JPQFymbFyF1TjoU3H_yXhgHaHa?pid=Api&P=0&h=180" 
+                        class="rounded-circle" alt="User">
+                        <div>
+                            <small class="fw-bold d-block">Sara</small>
+                            <small class="text-muted">Admin</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Dashboard Content -->
+        <div class="p-4">
+            <h2 class="mb-4">Dashboard Overview</h2>
+
+            <!-- Stat Cards -->
+            <div class="row g-4 mb-5">
+                <div class="col-xl-3 col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">Ratings</h6>
+                                    <h3 class="fw-bold">13k</h3>
+                                    <small class="text-success">↑ 15.2%</small>
+                                </div>
+                                <img src="https://via.placeholder.com/60" class="rounded" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">Sessions</h6>
+                                    <h3 class="fw-bold">24.5k</h3>
+                                    <small class="text-success">↑ 8.4%</small>
+                                </div>
+                                <img src="https://via.placeholder.com/60" class="rounded" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h6 class="text-muted">Transactions</h6>
+                            <div class="row text-center mt-3">
+                                <div class="col"><h5 class="fw-bold">245k</h5><small>Orders</small></div>
+                                <div class="col"><h5 class="fw-bold text-success">12.5k</h5><small>Customers</small></div>
+                                <div class="col"><h5 class="fw-bold text-info">1.54k</h5><small>Products</small></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-md-6">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body">
+                            <h6 class="text-muted">Total Sales</h6>
+                            <h3 class="fw-bold">$21,454</h3>
+                            <small class="text-success">This Month</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row -->
+            <div class="row g-4">
+                <!-- Total Sales -->
+                <div class="col-lg-5">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-header bg-white">Total Sales</div>
+                        <div class="card-body">
+                            <div class="bg-light rounded" style="height: 280px; display:flex; align-items:center; justify-content:center;">
+                                <p class="text-muted">Line Chart - Total Sales (Placeholder)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Revenue Report -->
+                <div class="col-lg-4">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-header bg-white">Revenue Report</div>
+                        <div class="card-body">
+                            <div class="bg-light rounded" style="height: 280px; display:flex; align-items:center; justify-content:center;">
+                                <p class="text-muted">Bar Chart - Revenue</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sales Overview -->
+                <div class="col-lg-3">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-header bg-white">Sales Overview</div>
+                        <div class="card-body text-center">
+                            <div class="mx-auto" style="width: 180px; height: 180px; border-radius: 50%; border: 25px solid #6f42c1; display: flex; align-items: center; justify-content: center;">
+                                <div>
+                                    <h2 class="fw-bold">102k</h2>
+                                    <small>Orders</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Sections -->
+            <div class="row g-4 mt-4">
+                <!-- Activity Timeline -->
+                <div class="col-lg-5">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-header bg-white">Activity Timeline</div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li class="mb-3">• 8 Invoices have been paid <small class="text-muted float-end">Today</small></li>
+                                <li class="mb-3">• Create a new project for client <small class="text-muted float-end">Yesterday</small></li>
+                                <li>• Order #23765 from September <small class="text-muted float-end">2 days ago</small></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Upgrade Plan -->
+                <div class="col-lg-3">
+                    <div class="card shadow-sm border-0 h-100 bg-primary text-white">
+                        <div class="card-body">
+                            <h5>Upgrade Your Plan</h5>
+                            <h4 class="mt-4">Platinum</h4>
+                            <h2>$2,124 <small class="fs-5">/year</small></h2>
+                            <button class="btn btn-light w-100 mt-4">Process to Payment →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meeting Schedule -->
+                <div class="col-lg-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-header bg-white">Meeting Schedule</div>
+                        <div class="card-body">
+                            <div class="mb-3 p-2 border rounded">
+                                <strong>Call with Woods</strong><br>
+                                <small class="text-muted">31 Jan, 10:00 AM</small>
+                            </div>
+                            <div class="mb-3 p-2 border rounded">
+                                <strong>Meeting with Mark</strong><br>
+                                <small class="text-muted">Today, 02:30 PM</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

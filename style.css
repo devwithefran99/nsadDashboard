@@ -1,0 +1,22 @@
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.nav-link {
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+.nav-link.active {
+    background-color: #6f42c1 !important;
+    color: white !important;
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1) !important;
+}
